@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "title": "Initial project skeleton",
+    "description": "Set up a minimal code structure, tests, and any essential configuration for this project.",
+    "status": "todo",
+    "priority": 1
+  }
+]

@@ -1,0 +1,8 @@
+Project: BitStreamX
+
+Description:
+a python script to create a made up 10 day Weather Forecast for the planet Jupiter
+
+Notes:
+- This spec is intentionally brief. Your initializer agent can expand it
+  into a detailed feature_list.json and progress log later.
